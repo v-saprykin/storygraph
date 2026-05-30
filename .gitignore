@@ -1,0 +1,64 @@
+# Build outputs
+bin/
+obj/
+out/
+artifacts/
+TestResults/
+coverage/
+*.trx
+*.coverage
+*.coveragexml
+
+# IDE
+.vs/
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Rider
+*.DotSettings.user
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
+*.log
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+appsettings.Development.json
+appsettings.Local.json
+secrets.json
+
+# Database dumps
+*.dump
+*.backup
+*.sql.gz
+*.bak
+
+# Private manuscript data
+private/
+manuscript/
+real-manuscript/
+storygraph-private-data/
+*.manuscript.md
+*.private.md
+
+# Node / frontend, if added later
+node_modules/
+dist/
+build/
+
+# Python, if added later
+__pycache__/
+*.py[cod]
+.venv/
+venv/
